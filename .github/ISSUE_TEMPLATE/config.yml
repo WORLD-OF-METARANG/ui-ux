@@ -1,5 +1,0 @@
-blank_issues_enabled: false
-contact_links:
-  - name: "📐 Issue Standard & Automated Governance Guide | راهنمای استاندارد ثبت ایشو و اتوماسیون"
-    url: https://github.com/iranpsc/Metaverse-Rang-UI-UX/blob/main/.github/ISSUE_TEMPLATE/ISSUE-STANDARD.md
-    about: "Read the bilingual rules for auto-directory scaffolding, v2/v3 versioning, and PR quality gates before opening an issue."
