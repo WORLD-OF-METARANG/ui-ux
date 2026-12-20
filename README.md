@@ -1,11 +1,13 @@
 <!-- METARANG-7LANG-HEADER-START -->
-<div dir="ltr" lang="en-US" itemscope itemtype="https://schema.org/SoftwareSourceCode">
+<!-- METARANG-DOC-REV: 2026-12-20T20:32:07Z | 38295255d1cf -->
+<div itemscope itemtype="https://schema.org/SoftwareSourceCode">
   <meta itemprop="name" content="WORLD-OF-METARANG / ui-ux" />
   <meta itemprop="codeRepository" content="https://github.com/WORLD-OF-METARANG/ui-ux" />
   <meta itemprop="programmingLanguage" content="W3C Design Tokens JSON (DTCG), GitHub Actions YAML, Markdown" />
   <meta itemprop="license" content="https://www.gnu.org/licenses/agpl-3.0" />
   <meta itemprop="version" content="AUDIT-v2026.12.19-R3" />
   <meta itemprop="inLanguage" content="en-US" />
+</div>
 
 ![Audit Version](https://raw.githubusercontent.com/WORLD-OF-METARANG/audit-engine/main/badges/org-audit-version.svg) ![40-Repo Readiness](https://raw.githubusercontent.com/WORLD-OF-METARANG/audit-engine/main/badges/org-stability.svg) ![8 Operational Flows](https://raw.githubusercontent.com/WORLD-OF-METARANG/audit-engine/main/badges/org-operational-flows.svg)
 
@@ -220,5 +222,3 @@ All UI/UX and Design System contributions follow the **WORLD-OF-METARANG** issue
 - **Vault 3 (`repo-topology`):** `topology/agents-guides/ui-ux.GEMINI.md`
 - **Vault 4 (`executive-specs`):** `architecture/dossiers/ui-ux-design-systems/ui-ux-charter.md`
 - **Vault 5 (`metarang-media`):** `geo-dossiers/ui-ux.md`
-
-</div>
